@@ -1,7 +1,7 @@
 # kernel-config
 # My Gentoo Kernel Configuration (laptop)
 ## Kernel Version 
-> I am using the 6.18.57-gentoo-x86_64 kernel
+> I am using the 6.18.64-gentoo-christina kernel
 ## My Features
 - Compiled With Clang and ThinLTO
 - Some Powersaving Features
@@ -10,19 +10,21 @@
 - Tickless Kernel
 - Schedutil Governor
 - Only Supports ext4 filesystem
-- Zram Support (As Module)
+- Zram Support
 - I2C Touchpad Via AMD Gpio Pin support
 - Support For Basic Networking like Wifi, ipv4/6
 - Support for legacy iptables and virtio networking
 - Support for virtio drivers
 - Support for vhost drivers
 - No systemd support
-- Support openrc, runit, etc
+- Support openrc
 - Support For gentoo tweaks
 - Some tweaks for my AMD cpu
 - Compiled for my exact architecture
 - Added support for esp32 serial usb
 - Removed some drivers because of copy fail and dirty frag
+- Used TEO cpu idle governor
+- 300 hz timer freq
 ## Setup & Build
 > Make sure to run as Root or just sudo (unless you've set permissions for your user on the /usr/src/linux directory)
 0. Make sure your kernel source is symlinked as /usr/src/linux
